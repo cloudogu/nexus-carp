@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/cloudogu/carp v1.3.1
 	github.com/cloudogu/go-health v0.0.0-20180424113502-e96095b4c224
-	github.com/cloudogu/nexus-scripting v0.3.2
+	github.com/cloudogu/nexus-scripting v0.3.3
 	github.com/op/go-logging v0.0.0-20160315200505-970db520ece7
 	github.com/pkg/errors v0.9.1
 	github.com/stretchr/testify v1.12.1

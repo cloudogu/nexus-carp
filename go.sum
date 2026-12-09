@@ -4,8 +4,8 @@ github.com/cloudogu/go-cas v2.2.2+incompatible h1:W8RYzsNQmCFvfVmA2HAUoBVUr4R32u
 github.com/cloudogu/go-cas v2.2.2+incompatible/go.mod h1:9qWvEnURAu/PtZFvpi/sEbPAKBn0VAhs73NlQfTcXWw=
 github.com/cloudogu/go-health v0.0.0-20180424113502-e96095b4c224 h1:7zMzmEcgHumtT5DJgCzdq6+UZzyEPHGScCCbW43hbJ4=
 github.com/cloudogu/go-health v0.0.0-20180424113502-e96095b4c224/go.mod h1:lUZW9Gq3gwxmBW1gMVA3N+mlINQgkiw10N6Rrw1qXdI=
-github.com/cloudogu/nexus-scripting v0.3.2 h1:JEc5ncn98n9c8BVlFPGzRLjzse0sYafceaCZRbE9kUw=
-github.com/cloudogu/nexus-scripting v0.3.2/go.mod h1:2g8YDpCOsqLX+uGgWJjn8vrcOj/PYm74YD4fJAA8CH8=
+github.com/cloudogu/nexus-scripting v0.3.3 h1:+m3hTyzwa8evSRCLgrlzNRAmYUkmMyuab6Qc4mf9VWA=
+github.com/cloudogu/nexus-scripting v0.3.3/go.mod h1:tp6faQsCGoSLbtZmyKXgbTUCMarPhN+P9XvcbdR22Xw=
 github.com/codahale/hdrhistogram v0.0.0-20161010025455-3a0bb77429bd/go.mod h1:sE/e/2PUdi/liOCUjSTXgM1o87ZssimdTWN964YiIeI=
 github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
